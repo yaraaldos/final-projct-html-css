@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>طويق كودرز - Saudi Coders Wall</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-papb1+11SzOVeMSnJ/jW2B2+4G0q6XbKlz+gKUPGSpqQx1GgTZ1TjbdRNsZYF3E+Tw3R8jBxRxK3wYwO7r1F5g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo"> <!-- لوجو أكاديمية طويق -->
+                <img src="https://tuwaiq.edu.sa/img/logo-v2/logo.png" alt="لوجو أكاديمية طويق"
+                    style="max-width:150px;" />
+                <span>طويق كودرز</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن طويق</a></li>
+                <li><a href="#coders">المبرمجين</a></li>
+                <li><a href="#stories">قصص إلهام</a></li>
+                <li><a href="#achievements">إنجازاتنا</a></li>
+                <li><a href="#join">انضم لنا</a></li>
+                <li><a href="#quotes">كلمات ملهمة</a></li>
+                <li><a href="#contact">تواصل</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero" aria-label="صورة ولي العهد مع اقتباس">
+        <div class="hero-content container">
+            <img src="mbs.png" محمد بن سلمان" style="max-width:300px; border-radius:15px; " />
+
+            <div class="hero-text">
+                <h1>همتنا مثل همه طويق</h1>
+                <p>"رؤية 2030 تهدف لبناء جيل مبدع ومتميز في التقنية والبرمجة." - محمد بن سلمان</p>
+
+            </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about container">
+
+        <div class="about-text">
+            <h2>عن أكاديمية طويق</h2>
+            <p style="padding-top: 4%; padding-left: 2%; padding-right: 2%;">
+                أكاديمية طويق منصة تعليمية سعودية رائدة في تطوير مهارات الشباب في التقنية والبرمجة، تقدم برامج تدريبية
+                متقدمة وورش عمل لتحفيز الابتكار ودعم المواهب الوطنية.
+            </p>
+        </div>
+    </section>
+
+    <!-- Coders Section -->
+    <section id="coders" class="cards-container">
+        <h2 style="padding-top:4% ;">المبرمجون والمبرمجات المتميزون</h2>
+
+        <div class="card">
+            <img src="web.png" alt="إسراء الحسن" />
+            <div class="card-content">
+                <h2>إسراء الحسن</h2>
+                <p class="role">تطوير التطبيقات</p>
+                <p class="university">جامعة الملك سعود</p>
+                <p>صممت تطبيقًا لخدمة طالبات الجامعة.</p>
+                <button class="btn">اعرف أكثر</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ai.png" alt="نورة العتيبي" />
+            <div class="card-content">
+                <h2>نورة العتيبي</h2>
+                <p class="role">الذكاء الاصطناعي</p>
+                <p class="university">جامعة الملك فهد للبترول والمعادن</p>
+                <p>مشروع للتعرف على النباتات الصحراوية.</p>
+                <button class="btn">اعرف أكثر</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="cs.png" alt="محمد القحطاني" />
+            <div class="card-content">
+                <h2>محمد القحطاني</h2>
+                <p class="role">الأمن السيبراني</p>
+                <p class="university">جامعة الأميرة نورة</p>
+                <p>فائز في هاكاثون طويق سايبر.</p>
+                <button class="btn">اعرف أكثر</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="vr.png" alt="لمى السبيعي" />
+            <div class="card-content">
+                <h2>لمى السبيعي</h2>
+                <p class="role">الواقع المعزز والافتراضي (AR/VR)</p>
+                <p class="university">جامعة الملك عبدالعزيز</p>
+                <p>مشروع تفاعلي لتعليم الأطفال.</p>
+                <button class="btn">اعرف أكثر</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stories Section -->
+    <section id="stories">
+        <h2>قصص إلهام</h2>
+        <div class="stories">
+            <div class="story">
+                <h3>نورة . ف</h3>
+                <p>بدأت رحلتها مع طويق بدون خلفية تقنية، واليوم تعمل على تطبيق يساعد الأطفال على التعلم من خلال الواقع
+                    المعزز.</p>
+                <a href="#" class="more-btn">المزيد <span class="arrow">➜</span></a>
+            </div>
+            <div class="story">
+                <h3>عبدالله . س</h3>
+                <p>شارك في معسكر الأمن السيبراني، وتم اختياره ضمن أفضل 10 مشاركين وتم توظيفه في شركة كبرى.</p>
+                <a href="#" class="more-btn">المزيد <span class="arrow">➜</span></a>
+            </div>
+
+            <div class="story">
+                <h3>ريم . أ</h3>
+                <p>حولت شغفها بالتصميم إلى مهارة Frontend، وصممت موقعًا لمبادرة اجتماعية بالتعاون مع فريقها في طويق.</p>
+                <a href="#" class="more-btn">المزيد <span class="arrow">➜</span></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+
+    <section id="achievements">
+        <h2>إنجازاتنا</h2>
+        <div class="achievements">
+            <div class="achievement">
+                <i class="fas fa-project-diagram" aria-hidden="true"></i>
+                <h3>+150</h3>
+                <p>مشروع تقني</p>
+            </div>
+            <div class="achievement">
+                <i class="fas fa-trophy" aria-hidden="true"></i>
+                <h3>+50</h3>
+                <p>مشاركة في هاكاثونات</p>
+            </div>
+            <div class="achievement">
+                <i class="fas fa-users" aria-hidden="true"></i>
+                <h3>+200</h3>
+                <p>مبرمج ومبرمجة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="join" class="join">
+        <h2>انضم إلى طويق كودرز</h2>
+        <p>هل أنت مبرمج أو مبرمجة من طويق؟ نود عرضك معنا!</p>
+        <form>
+            <input type="text" placeholder="اسمك الكامل" required />
+            <input type="text" placeholder="تخصصك (Frontend, Backend...)" required />
+            <textarea placeholder="نبذة عنك أو رابط GitHub" rows="4" required></textarea>
+            <button type="submit">أرسل الآن</button>
+        </form>
+    </section>
+
+    <!-- Quotes Section -->
+    <section id="quotes">
+        <h2>كلمات ملهمة</h2>
+        <div class="quotes">
+            <div class="quote">
+                <span style="color: #dcb209;">"</span> البرمجة لا تقتصر على الأكواد، بل على الإبداع في الحلول. <span
+                    style="color: #dcb209;">"</span>
+            </div>
+            <div class="quote">
+                <span style="color: #dcb209;">"</span>في طويق، كل تحدي هو فرصة للنمو والتعلم.<span
+                    style="color: #dcb209;">"</span>
+            </div>
+            <div class="quote">
+                <span style="color: #dcb209; ">"</span>لا تنتظر الفرصة... برمجها!<span style="color: #dcb209;">"</span>
+            </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>تواصل معنا: info@tuwaigcoders.sa | +966-1234-5678 </p>
+        <p>
+            <a href="#about">عن طويق </a> |
+            <a href="#coders">المبرمجين</a> |
+            <a href="#home">الرئيسية</a> |
+            <a href="#contact">تواصل</a>
+        </p>
+        <p>
+            تابعنا:
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">لينكدإن</a> -
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">تويتر</a>
+        </p>
+        <p>صنع بواسطة يارا </p>
+    </footer>
+
+</body>
+
+</html>

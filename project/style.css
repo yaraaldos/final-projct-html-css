@@ -1,0 +1,539 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+    line-height: 1.6;
+    direction: rtl;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navbar */
+nav {
+    background: linear-gradient(90deg, #4a3f85, #1e3c72);
+    color: #f0e9e0;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(30, 60, 114, 0.5);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #f0e9e0;
+    text-decoration: none;
+    font-weight: 60;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background-color: #ffe066;
+    color: #1e3c72;
+}
+
+.hero {
+
+    background: linear-gradient(135deg, #1a1a40, #8e44ad, #f78fb3, #42c2f9);
+    color: white;
+    position: relative;
+    padding: 80px 20px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    min-height: 700px;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 60, 114, 0.75);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 1100px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    z-index: 1;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.7);
+}
+
+.prince-img {
+    max-width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.7);
+    flex: 1 1 320px;
+    min-width: 280px;
+    object-fit: cover;
+}
+
+.hero-text {
+    flex: 1 1 500px;
+    text-align: right;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #ffffff;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text p {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-style: italic;
+    text-shadow: 1px 1px 4px rgba(249, 211, 66, 0.6);
+}
+
+.tuwaig-logo img {
+    max-width: 128px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(249, 211, 66, 0.6);
+    flex: 0 0 130px;
+}
+
+/* About Section */
+#about {
+    background-image: url(image\ backgraound\ -3.png);
+    display: flex;
+    flex-direction: column;
+    padding: 90 px;
+    border-bottom: 2px solid #1e3c72;
+    text-align: center;
+    min-height: 700px;
+}
+
+
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+
+    flex: 2 1 600px;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-text h2 {
+    display: flex;
+    flex-direction: column;
+    font-size: 2.5rem;
+    color: #4a3f85;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    display: flex;
+    font-size: 1.5rem;
+    color: #333;
+    line-height: 1.5;
+
+}
+
+/* Cards Container */
+.cards-container {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.cards-container h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #0a0624;
+}
+
+/* Individual Card */
+.card {
+    background: linear-gradient(90deg, #4a3f85, #1e3c72);
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 10px 20px rgba(30, 60, 114, 0.6);
+    color: #f0e9e0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 30px rgba(30, 60, 114, 0.9);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 3px solid #4a3f85;
+}
+
+.card-content {
+    padding: 15px 20px;
+    text-align: right;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-content h2 {
+    margin: 0 0 8px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.card-content p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #e0dede;
+}
+
+.card-content .role,
+.card-content .university {
+    font-weight: 600;
+    color: #ffe066;
+}
+
+.btn {
+    margin-top: 15px;
+    background-color: #ffe066;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 700;
+    color: #4a3f85;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #66c2ff;
+}
+
+/* Stories Section */
+#stories {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 1rem;
+}
+
+#stories h2 {
+    text-align: center;
+    color: #0a0624;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.stories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.story {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    transition: transform 0.3s;
+    text-align: right;
+}
+
+.story:hover {
+    transform: translateY(-5px);
+}
+
+.story h3 {
+    color: #4a3f85;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.story p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.more-btn {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #4a3f85;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.more-btn .arrow {
+    margin-right: 5px;
+    transition: transform 0.3s ease;
+}
+
+.more-btn:hover .arrow {
+    transform: translateX(5px);
+}
+
+.more-btn:hover {
+    color: #4a3f85;
+}
+
+
+
+/* محتوى القسم فوق الخلفية */
+#achievements>* {
+    position: relative;
+    z-index: 1;
+
+}
+
+/* Achievements Section */
+#achievements {
+    width: 100vw;
+    margin: 0;
+    padding: 80px 0;
+    text-align: center;
+    background:
+        linear-gradient(rgba(74, 63, 133, 0.75), rgba(30, 60, 114, 0.75)),
+        url('https://cdn.tuwaiq.edu.sa/landing/news/dq25ve5j.32p.JPEG') no-repeat center center/cover;
+    color: #fff;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.7);
+    position: relative;
+    overflow: hidden;
+}
+
+#achievements h2 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+}
+
+.achievements {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.achievement {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 35px 30px;
+    border-radius: 15px;
+    width: 260px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.achievement:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 25px rgba(255, 255, 255, 0.3);
+}
+
+.achievement i {
+    font-size: 4rem;
+    color: #ffd700;
+    filter: drop-shadow(1px 1px 2px rgba(255, 255, 255, 0.8));
+}
+
+.achievement h3 {
+    font-size: 3rem;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+.achievement p {
+    font-size: 1.25rem;
+    margin: 0;
+    font-weight: 600;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.9);
+}
+
+
+
+
+/* Join Section */
+#join {
+    background-color: #4a3f85;
+    color: white;
+    border-radius: 12px;
+    padding: 60px 20px;
+    text-align: center;
+    margin: 60px auto;
+    max-width: 700px;
+}
+
+#join h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#join p {
+    font-size: 1.125rem;
+    margin-bottom: 30px;
+}
+
+#join form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#join input,
+#join textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+}
+
+#join button {
+    width: 100%;
+    max-width: 500px;
+    background-color: #f9d342;
+    border: none;
+    color: #4a3f85;
+    padding: 14px 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#join button:hover {
+    background-color: #ffe066;
+}
+
+/* Quotes Section */
+#quotes {
+    max-width: 1200px;
+    margin: 60px auto 100px;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+#quotes h2 {
+    color: #0a0624;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.quotes {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.quote {
+    background-color: #fff;
+    border-left: 8px solid #4a3f85;
+    padding: 20px 30px;
+    width: 80%;
+    border-radius: 12px;
+    font-style: italic;
+    font-size: 1.25rem;
+    color: #333;
+    box-shadow: 0 6px 15px rgba(42, 157, 244, 0.3);
+}
+
+/* Footer */
+
+footer {
+    background: linear-gradient(90deg, #4a3f85, #1e3c72);
+    color: #cbd5e1;
+    padding: 100px;
+    text-align: center;
+    font-size: 1rem;
+    min-height: 400px;
+    align-items: center;
+
+
+
+}
+
+footer a {
+    color: #ffe066;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
